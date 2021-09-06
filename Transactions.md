@@ -23,3 +23,5 @@ Each Output looks as following:
 | recipient   | The address to send the transaction to                   | String    |
 | amount      | The amount of crypto in 10e-18 units                     | VarLong   |
 | data        | Additional Data for smart contracts                      | ByteArray |
+
+The transaction is hex encoded.
