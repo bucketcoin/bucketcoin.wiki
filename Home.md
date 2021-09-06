@@ -1,1 +1,2 @@
-Welcome to the bucketcoin wiki!
+![](https://ibb.co/LScdtv0)
+# Welcome to the Bucketcoin wiki!
