@@ -24,4 +24,4 @@ Each Output looks as following:
 | amount      | The amount of crypto in 10e-18 units                     | VarLong   |
 | data        | Additional Data for smart contracts                      | ByteArray |
 
-The transaction is hex encoded.
+The transaction is hex encoded
